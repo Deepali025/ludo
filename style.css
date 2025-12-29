@@ -1,0 +1,111 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+height: 100vh;
+background-color: rgb(32,34,56);
+}
+.ludo{
+    background-color: white ;
+    width:500px;
+    height: 500px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+.blue,.red,.yellow,.green{
+width: 200px;
+height: 200px;
+display: flex;
+justify-content:center;
+align-items: center;
+
+}
+.blue{
+    background-color: blue;
+}
+.red{
+    background-color: red;
+}
+.yellow{
+    background-color: yellow;
+}
+.green{
+    background-color: green;
+}
+.box{
+    width: 150px;
+    height: 150px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.blue .box .insidebox{
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+    margin: 10px;
+}
+.red .box .insidebox{
+    width: 50px;
+    height: 50px;
+    background-color: red;
+    margin: 10px;
+}
+.green .box .insidebox{
+    width: 50px;
+    height: 50px;
+    background-color: green;
+    margin: 10px;
+}
+.yellow .box .insidebox{
+    width: 50px;
+    height: 50px;
+    background-color: yellow;
+    margin: 10px;
+}
+.square{
+    font-size: 25px;
+   width:32px;
+   height: 32px;
+   border: 1px solid black;
+}
+.squareContainer{
+    display: flex;
+}
+.row{
+   width:500px ;
+   height: 100px;
+   display: flex;
+   justify-content: space-between;
+}
+.row1{
+display: flex;
+
+}
+.greenFont{
+    color: green;
+}
+.blueFont{
+    color: blue;
+}
+.yellowFont{
+    color: yellow;
+}
+.redFont{
+    color: red;
+}
+.ludocenter{
+    width: 100px;
+    height: 100px;
+    font-size: 80px;
+    color:#ffd700;
+    position: absolute;
+    background-color: rgb(32,34,56);
+}
